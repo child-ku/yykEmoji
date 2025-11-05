@@ -1,17 +1,9 @@
 package com.tb.emoji;
 
-import android.content.Context;
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
-import android.util.AttributeSet;
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.RelativeLayout;
-
-import com.nineoldandroids.animation.Animator;
-import com.nineoldandroids.animation.AnimatorSet;
-import com.nineoldandroids.animation.ObjectAnimator;
+import ohos.agp.components.*;
+import ohos.agp.graphics.PixelMap;
+import ohos.agp.graphics.PixelMapFactory;
+import ohos.app.Context;
 
 import java.util.ArrayList;
 

@@ -1,7 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.tb.emoji" >
-    <uses-sdk
-        android:minSdkVersion="14"
-        android:targetSdkVersion="21" />
-</manifest>
+<ohos:manifest xmlns:ohos="http://schemas.huawei.com/res/ohos"
+    package="com.tb.emoji">
+</ohos:manifest>

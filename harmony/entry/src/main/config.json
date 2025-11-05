@@ -1,0 +1,50 @@
+{
+  "app": {
+    "bundleName": "com.example.harmonychatapp",
+    "vendor": "example",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "apiVersion": {
+      "compatible": 9,
+      "target": 9
+    }
+  },
+  "deviceConfig": {
+    "default": {
+      "orientation": "portrait",
+      "screenShape": "rectangle"
+    }
+  },
+  "module": {
+    "package": "com.example.harmonychatapp",
+    "name": ".EntryAbility",
+    "mainAbility": "EntryAbility",
+    "deviceType": ["phone"],
+    "distro": {
+      "deliveryWithInstall": true,
+      "moduleName": "entry",
+      "moduleType": "entry"
+    },
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "label": "Harmony Chat App",
+        "icon": "$media:icon",
+        "description": "Entry ability of the application",
+        "type": "page",
+        "launchType": "standard",
+        "orientation": "portrait",
+        "formsEnabled": false,
+        "skills": [
+          {
+            "entities": ["entity.system.home"],
+            "actions": ["action.system.home"],
+            "uris": []
+          }
+        ]
+      }
+    ]
+  }
+}

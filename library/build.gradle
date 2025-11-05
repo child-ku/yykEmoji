@@ -1,17 +1,17 @@
-apply plugin: 'com.android.library'
+apply plugin: 'com.huawei.ohos.library'
 
-android {
-
-   compileSdkVersion 21
-    buildToolsVersion "21.1.0"
-
+harmony {
+    compileSdkVersion 9
+    buildToolsVersion "3.0.0.993"
+    defaultConfig {
+        minSdkVersion 9
+        targetSdkVersion 9
+    }
 }
 
 dependencies {
-    compile fileTree(dir: 'libs', include: ['*.jar'])
-    compile 'com.android.support:support-v4:21.1.1'
-    compile 'com.android.support:appcompat-v7:22.1.1'
-    compile 'com.nineoldandroids:library:2.4.0'
-    compile 'com.google.code.gson:gson:2.2.+'
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'com.huawei.hms:base:6.7.0.300'
+    implementation 'com.google.code.gson:gson:2.8.9'
 }
 
