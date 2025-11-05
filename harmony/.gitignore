@@ -1,0 +1,10 @@
+# HarmonyOS project ignore files
+.hvigor/
+.idea/
+node_modules/
+dist/
+build/
+*.log
+*.iml
+.DS_Store
+oh_modules/

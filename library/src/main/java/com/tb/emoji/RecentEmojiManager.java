@@ -1,9 +1,8 @@
 package com.tb.emoji;
 
-import android.content.Context;
-import android.content.SharedPreferences;
-import android.text.TextUtils;
-import android.util.Base64;
+import ohos.app.Context;
+import ohos.data.preferences.Preferences;
+import ohos.utils.Base64;
 
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -11,19 +10,18 @@ import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.util.Collection;
+import java.util.Objects;
 
 
 //SharedPerferences工具
 
 public class RecentEmojiManager {
-    public static final String PREFERENCE_NAME = "recentFace";//"preference";
+    public static final String PREFERENCE_NAME = "recentFace";
 
-    private SharedPreferences mPreferences;
-    private SharedPreferences.Editor mEditor;
+    private Preferences mPreferences;
 
     private RecentEmojiManager(Context context) {
-        mPreferences = context.getSharedPreferences(RecentEmojiManager.PREFERENCE_NAME, Context.MODE_PRIVATE);
-        mEditor = mPreferences.edit();
+        mPreferences = context.getPreferences(Preferences.MODE_PRIVATE);
     }
 
     public static RecentEmojiManager make(Context context) {
@@ -36,7 +34,8 @@ public class RecentEmojiManager {
     }
 
     public RecentEmojiManager putString(String key, String value) {
-        mEditor.putString(key, value).apply();
+        mPreferences.putString(key, value);
+        mPreferences.flushSync();
         return this;
     }
 

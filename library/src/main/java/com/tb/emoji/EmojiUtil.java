@@ -1,10 +1,13 @@
 package com.tb.emoji;
 
-import android.content.Context;
-import android.content.res.Resources;
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
+import ohos.app.Context;
+import ohos.global.resource.NotExistException;
+import ohos.global.resource.Resource;
+import ohos.global.resource.ResourceManager;
+import ohos.media.image.PixelMap;
+import ohos.media.image.PixelMapFactory;
 
+import java.io.IOException;
 import java.util.ArrayList;
 
 

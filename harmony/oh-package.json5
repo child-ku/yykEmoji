@@ -1,0 +1,13 @@
+{
+  "name": "harmony-chat-app",
+  "version": "1.0.0",
+  "description": "HarmonyOS 3.0 Chat Application with Emoji Support",
+  "main": "entry/src/main/ets/EntryAbility.ts",
+  "scripts": {
+    "build": "hvigor build",
+    "clean": "hvigor clean"
+  },
+  "keywords": ["harmonyos", "chat", "emoji"],
+  "author": "",
+  "license": "MIT"
+}
